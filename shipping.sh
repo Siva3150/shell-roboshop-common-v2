@@ -31,5 +31,5 @@ VALIDATE $? "Creating APP user"
 # systemctl restart shipping &>> $logs_file
 # VALIDATE $? "Restarting/Starting shipping"
 
-restart
+app_restart
 print_total_time

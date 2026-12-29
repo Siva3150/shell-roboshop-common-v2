@@ -10,5 +10,5 @@ python_set_up
 systemd_setup
 
 
-restart
+app_restart
 print_total_time

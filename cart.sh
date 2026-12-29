@@ -8,7 +8,8 @@ check_root
 app_set_up
 nodejs_setup
 systemd_setup
-restart
+
+app_restart
 print_total_time
 
 
