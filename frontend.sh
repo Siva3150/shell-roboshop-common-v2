@@ -34,8 +34,8 @@ VALIDATE $? "Unzipping frontend code"
 cp $SCRIPT_DIR/roboshop.conf /etc/nginx/default.d/roboshop.conf &>>LOG_FILE
 VALIDATE $? "Copied roboshop configuration file"
 
-nginx -t &>> $logs_file
-validate $? "Nginx Configuration"
+nginx -t &>>LOG_FILE
+VALIDATE $? "Nginx Configuration"
 
 systemctl restart nginx &>>LOG_FILE
 VALIDATE $? "Restarting nginx"
