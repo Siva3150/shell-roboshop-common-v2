@@ -3,7 +3,7 @@
 source ./common.sh
 
 check_root
-VALIDATE
+#VALIDATE
 print_total_time
 
 cp mongo.repo /etc/yum.repos.d/mongo.repo &>>$LOG_FILE
