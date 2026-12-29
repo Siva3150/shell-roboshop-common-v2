@@ -6,7 +6,7 @@ app_name=catalogue
 
 check_root
 app_set_up
-nodejs
+nodejs_setup
 systemd_setup
 
 
