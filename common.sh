@@ -117,7 +117,7 @@ VALIDATE $? "Changing to app directory"
 rm -rf /app/* &>>LOG_FILE
 VALIDATE $? "Removing existing code"
 
-unzip /tmp/$app_name.zip &>>LOG_FILE
+unzip -o /tmp/$app_name.zip &>>LOG_FILE
 VALIDATE $? "Unzip $app_name code"
 }
 
