@@ -3,7 +3,6 @@
 source ./common.sh
 
 check_root
-print_total_time
 
 cp mongo.repo /etc/yum.repos.d/mongo.repo &>>$LOG_FILE
 VALIDATE $? "Adding mongo repo"
@@ -22,3 +21,5 @@ VALIDATE $? "Allowing remote connections to MongoDB"
 
 systemctl restart mongod &>>$LOG_FILE
 VALIDATE $? "Restarting MongoDB"
+
+print_total_time

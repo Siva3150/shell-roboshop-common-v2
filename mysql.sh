@@ -3,7 +3,6 @@
 source ./common.sh 
 
 check_root
-print_total_time
 
 
 dnf module enable mysql:8.4 -y &>>$LOG_FILE 
@@ -21,3 +20,4 @@ VALIDATE $? "Starting mysql"
 mysql_secure_installation --set-root-pass RoboShop@1 &>>$LOG_FILE 
 VALIDATE $? "Setting root password"
 
+print_total_time

@@ -3,7 +3,6 @@
 source ./common.sh 
 
 check_root
-print_total_time
 
 dnf module disable redis -y &>>$LOG_FILE 
 VALIDATE $? "Disabling Default Redis"
@@ -22,3 +21,5 @@ VALIDATE $? "Enabling Redis"
 
 systemctl start redis &>>$LOG_FILE
 VALIDATE $? "Starting Redis"
+
+print_total_time
