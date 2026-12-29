@@ -5,7 +5,6 @@ source ./common.sh
 app_name=catalogue
 
 check_root
-VALIDATE
 app_set_up
 nodejs
 systemd_setup

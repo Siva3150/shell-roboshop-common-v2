@@ -5,7 +5,6 @@ source ./common.sh
 app_name=shipping 
 
 check_root
-VALIDATE
 app_set_up
 java_set_up
 systemd_setup

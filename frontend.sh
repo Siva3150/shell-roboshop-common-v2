@@ -3,7 +3,6 @@
 source ./common.sh 
 
 check_root
-VALIDATE
 
 dnf module disable nginx -y &>>LOG_FILE
 VALIDATE $? "Disabling nginx"

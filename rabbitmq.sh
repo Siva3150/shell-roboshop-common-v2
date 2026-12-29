@@ -3,7 +3,6 @@
 source ./common.sh 
 
 check_root
-VALIDATE
 print_total_time
 
 cp $SCRIPT_DIR/rabbitmq.repo /etc/yum.repos.d/rabbitmq.repo &>>$LOG_FILE

@@ -3,7 +3,6 @@
 source ./common.sh 
 
 check_root
-VALIDATE
 print_total_time
 
 
