@@ -60,22 +60,22 @@ VALIDATE $? "Installing Dependencies"
 
 java_set_up(){
 
-dnf module enable maven:3.9 -y &>> $logs_file
-dnf install maven java-25-openjdk-devel -y &>> $logs_file
+dnf module enable maven:3.9 -y &>>$LOG_FILE
+dnf install maven java-25-openjdk-devel -y &>>$LOG_FILE
 VALIDATE $? "Installing Java and Maven"
 
-alternatives --set java "/usr/lib/jvm/java-25-openjdk/bin/java" &>> $logs_file 
+alternatives --set java "/usr/lib/jvm/java-25-openjdk/bin/java" &>>$LOG_FILE 
 VALIDATE $? "Setting Java 25 as default Java version"
 
 echo "export JAVA_HOME=$(dirname $(dirname $(readlink -f /usr/bin/java)))" > /etc/profile.d/java.sh
-source /etc/profile.d/java.sh &>> $logs_file
-echo $JAVA_HOME &>> $logs_file
+source /etc/profile.d/java.sh &>>$LOG_FILE
+echo $JAVA_HOME &>>$LOG_FILE
 VALIDATE $? "Setting JAVA_HOME for maven"
 
-mvn clean package &>> $logs_file
+mvn clean package &>>$LOG_FILE
 VALIDATE $? "Installing dependencies"
 
-mv target/shipping.jar shipping.jar &>> $logs_file
+mv target/shipping.jar shipping.jar &>>$LOG_FILE
 VALIDATE $? "Moving shipping.jar file"
 
 }
